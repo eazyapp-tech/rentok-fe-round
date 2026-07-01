@@ -2,7 +2,7 @@
 
 ## Why this round exists
 
-This role is **not** building LLM-integrated product UIs. It's building SaaS web apps for RentOk
+This role is building SaaS web apps for RentOk
 with heavy use of coding agents (Claude Code, Cursor, etc.) doing a large share of the actual
 typing. The skill that matters is: **can this person tell the difference between "the agent
 produced code that works" and "the agent produced code that's actually correct and scalable"** —
